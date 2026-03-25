@@ -1,0 +1,5 @@
+{
+  "name": "CNC Furniture AI Pipeline",
+  "description": "AI-powered pipeline for converting sketches and documents into manufacturable CNC joinery and DXF files.",
+  "requestFramePermissions": []
+}
